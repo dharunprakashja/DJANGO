@@ -1,0 +1,4 @@
+.venv/
+project/__pycache__/
+Students/__pycache__/
+Students/migrations/
